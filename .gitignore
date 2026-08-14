@@ -1,0 +1,33 @@
+# ortam
+.venv/
+__pycache__/
+*.pyc
+.env
+*.key
+
+# uretim ciktilari ve test malzemesi
+out/
+test-veo/
+test-lipsync/
+*.mp4
+*.png
+*.webp
+*.jpg
+*.mp3
+*.wav
+
+# musteri verisi
+*.dna.json
+
+# ucuncu taraf skill paketleri (Higgsfield)
+.agents/
+.claude/
+skills-lock.json
+
+# ic notlar ve maliyet analizleri (public repoya gitmez)
+TESLIM-ozet.md
+podcast-durum.md
+fal-model-analizi.md
+video-mimari-fal-vs-higgsfield.md
+suzig-kolye-video.md
+suzig-turkce-lipsync-notlari.md
